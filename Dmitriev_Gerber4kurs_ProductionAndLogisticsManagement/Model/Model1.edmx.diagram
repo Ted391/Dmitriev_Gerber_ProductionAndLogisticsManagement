@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ea17c495c33749dc8d46c0281d9477be" Name="Diagram1">
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.BillOfMaterials" Width="1.5" PointX="6" PointY="36.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Clients" Width="1.5" PointX="0.75" PointY="22.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Departaments" Width="1.5" PointX="0.75" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Employers" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.EmployerStatuses" Width="1.5" PointX="0.75" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Equipments" Width="1.5" PointX="3" PointY="18.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.EquipmentStatuses" Width="1.5" PointX="0.75" PointY="18.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.EquipmentTypes" Width="1.5" PointX="0.75" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.EquipmentUsageLogs" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.MaterialOrders" Width="1.5" PointX="3.75" PointY="48.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Materials" Width="1.5" PointX="3.75" PointY="40" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.MaterialTypes" Width="1.5" PointX="1.5" PointY="45.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.OrderPriorities" Width="1.5" PointX="0.75" PointY="25.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Orders" Width="1.5" PointX="3" PointY="29" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="27.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Posts" Width="1.5" PointX="0.75" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.ProductCategories" Width="1.5" PointX="1.5" PointY="35.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Products" Width="1.5" PointX="0.75" PointY="31.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.ProductStatuses" Width="1.5" PointX="1.5" PointY="38.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.PurchaseMaterialReceipts" Width="1.5" PointX="6" PointY="40.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Qualifications" Width="1.5" PointX="0.75" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Rates" Width="1.5" PointX="0.75" PointY="12.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.StockBalance" Width="1.5" PointX="6" PointY="43.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Suppliers" Width="1.5" PointX="1.5" PointY="48.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.TechOperations" Width="1.5" PointX="5.25" PointY="26.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.TechRoutes" Width="1.5" PointX="3" PointY="26.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.TermsOfPayment" Width="1.5" PointX="1.5" PointY="51.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Units" Width="1.5" PointX="1.5" PointY="40.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.UserRoles" Width="1.5" PointX="0.75" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.Warehouses" Width="1.5" PointX="3.75" PointY="44.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.WorkLogs" Width="1.5" PointX="0.75" PointY="43.125" IsExpanded="true" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_BOM_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_BOM_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Orders_Client" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Departments" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Posts" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Qualifications" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Rates" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Employers_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Log_Employer" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Equipments_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Equipments_Types" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Log_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Log_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_MatOrder_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Receipt_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Materials_Types" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Materials_Units" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Receipt_Material" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Stock_Material" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Orders_Priority" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Orders_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Orders_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Orders_WorkLog" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Products_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Products_Units" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_TechRoute_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Stock_Warehouse" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_Suppliers_Terms" ManuallyRouted="false" />
+        <AssociationConnector Association="Dmitriev_Gerber_PR10ProductionAndLogisticsManagementModel.FK_TechOperations_Route" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

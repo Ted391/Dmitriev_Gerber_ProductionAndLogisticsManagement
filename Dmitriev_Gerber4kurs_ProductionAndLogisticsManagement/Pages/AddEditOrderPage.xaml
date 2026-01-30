@@ -1,0 +1,43 @@
+﻿<Page x:Class="Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages.AddEditOrderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" d:Background="White"
+      Title="AddEditOrderPage">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Orientation="Vertical" Grid.Column="1" HorizontalAlignment="Center">
+            <TextBlock Text="Заказ" Margin="5"/>
+
+            <TextBlock Text="Клиент"/>
+            <ComboBox x:Name="cmbClient" Margin="5"/>
+
+            <TextBlock Text="Продукт"/>
+            <ComboBox x:Name="cmbProduct" Margin="5"/>
+
+            <TextBlock Text="Количество"/>
+            <TextBox x:Name="tbAmount" Margin="5"/>
+
+            <TextBlock Text="Приоритет" Margin="5"/>
+            <ComboBox x:Name="cmbPriority"/>
+
+            <TextBlock Text="Дедлайн"/>
+            <TextBox x:Name="tbDeadline" Margin="5"/>
+
+            <TextBlock x:Name="txtStatus" Text="Статус" Margin="5" Visibility="Hidden"/>
+            <ComboBox x:Name="cmbStatus" Visibility="Hidden"/>
+
+            <Button x:Name="btnAdd" Content="Создать" Click="btnAdd_Click" Visibility="Hidden"/>
+            <Button x:Name="btnUpdate" Content="Изменить" Click="btnUpdate_Click" Visibility="Hidden"/>
+        </StackPanel>
+    </Grid>
+</Page>

@@ -1,0 +1,73 @@
+﻿<Page x:Class="Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages.OrdersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" d:Background="White"
+      Title="OrdersPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+
+        <ComboBox Name="cmbFiterStatus" Grid.Column="1" Grid.Row="0" SelectionChanged="cmbFiterStatus_SelectionChanged"  Margin="5">
+            <!--
+            <ComboBoxItem Content="Все статусы"/>
+            <ComboBoxItem Content="Запланирован"/>
+            <ComboBoxItem Content="В работе"/>
+            <ComboBoxItem Content="На контроле качества"/>
+            <ComboBoxItem Content="Готов к отгрузке"/>
+            <ComboBoxItem Content="Отгружен"/>
+            <ComboBoxItem Content="Приостановлен"/>
+            <ComboBoxItem Content="Отменён"/>
+            <ComboBoxItem Content="Возврат на доработку"/>
+            -->
+        </ComboBox>
+
+        <ListView Name="LViewOrders" Grid.Column="0" Grid.ColumnSpan="4" Grid.Row="1" Margin="5" d:ItemsSource="{d:SampleData ItemCount=1}" MouseDoubleClick="LViewOrders_MouseDoubleClick">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black" BorderThickness="1">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="250"/>
+                            </Grid.ColumnDefinitions>
+
+                            <StackPanel Grid.Column="0" Margin="5">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="{Binding Order_ID, StringFormat='\{0} | '}"/>
+                                    <TextBlock Text="{Binding Products.Title}"/>
+                                </StackPanel>
+
+                                <TextBlock Text="{Binding Amount, StringFormat='Количество: \{0}'}"/>
+                                <TextBlock Text="{Binding OrderPriorities.Name, StringFormat='Приоритет: \{0}'}"/>
+                                <TextBlock Text="{Binding Deadline, StringFormat='Дедлайн: \{0}'}"/>
+                                <TextBlock Text="{Binding OrderStatuses.Name, StringFormat='Статус: \{0}'}"/>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button x:Name="btnAdd" Content="Добавить Заказ" Click="btnAdd_Click"  Grid.Row="2" Margin="5"/>
+    </Grid>
+</Page>

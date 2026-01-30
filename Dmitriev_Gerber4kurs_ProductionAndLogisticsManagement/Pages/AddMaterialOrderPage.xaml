@@ -1,0 +1,60 @@
+﻿<Page x:Class="Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages.AddMaterialOrderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Dmitriev_Gerber4kurs_ProductionAndLogisticsManagement.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="550" d:DesignWidth="800" d:Background="White"
+      Title="AddMaterialOrderPage">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200*"/>
+            <ColumnDefinition Width="200*"/>
+            <ColumnDefinition Width="200*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Column="1" Grid.Row="0" Orientation="Vertical" HorizontalAlignment="Center">
+            <TextBlock Text="Поставщик"/>
+            <ComboBox Name="cmbSupplier" Margin="5"/>
+
+            <TextBlock Text="Дата"/>
+            <TextBox Name="tbDate" Margin="5"/>
+
+            <TextBlock Text="Материал"/>
+            <ComboBox Name="cmbMaterial" Margin="5"/>
+
+            <TextBlock Text="Количество"/>
+            <TextBox Name="tbCount" Margin="5"/>
+
+            <Button x:Name="btnAdd" Content="Добавить" Click="btnAdd_Click" Margin="10"/>
+        </StackPanel>
+
+        <ListView Grid.Column="0" Grid.ColumnSpan="3" Grid.Row="1" Name="LVOrderMaterials" d:ItemsSource="{d:SampleData ItemCount=1}" Margin="5">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black" BorderThickness="1">
+                        <StackPanel Orientation="Vertical">
+                            <TextBlock Text="{Binding Materials.Name}" FontWeight="Bold"/>
+                            <TextBlock Text="{Binding Count, StringFormat='Количество: \{0}'}"/>
+                            <TextBlock Text="{Binding Price, StringFormat='Стоимость: \{0}'}"/>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button Grid.Column="1" Grid.Row="3" x:Name="btnSave" Content="Сохранить" Click="btnSave_Click" Margin="10"/>
+    </Grid>
+</Page>
